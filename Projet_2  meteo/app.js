@@ -8,7 +8,7 @@ jourActuel= jourActuel.charAt(0).toUpperCase() + jourActuel.slice(1);
 
 let tabJourEnOrdre= joursSemaine.slice(joursSemaine.indexOf(jourActuel)).concat(joursSemaine.slice(0, joursSemaine.indexOf(jourActuel)));
 
-const CLEFAPI= '87b8b3a10964dd033443345ec529363b';
+const CLEFAPI = import.meta.env.VITE_OPENWEATHER_KEY;
 let resultatAPI;
 const temps= document.querySelector(".temps");
 const temperature =document.querySelector(".temperature");
